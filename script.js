@@ -15,8 +15,8 @@ const PROJECT_DETAILS = {
     ],
     arch: "React Client  →  Express.js + Prisma REST API (OAuth 2.0 / JWT)  →  PostgreSQL  +  FastAPI / Gemini API",
     stack: ["React", "Express.js", "Prisma", "PostgreSQL", "FastAPI", "Gemini API", "Vercel", "Render"],
-    // TODO: Replace with exact GitHub repository URL for Flashr
-    link: "https://github.com/",
+    // TODO: Optionally replace with the specific GitHub repository URL for Flashr
+    link: "https://github.com/arunima2007",
   },
   "resume-builder": {
     kicker: "02 · FULL-STACK · AI WORKFLOW",
@@ -31,8 +31,8 @@ const PROJECT_DETAILS = {
     ],
     arch: "React + Redux Editor  →  15+ JWT-Secured Express APIs  →  MongoDB  +  Gemini API Analysis  →  PDF Export",
     stack: ["React", "Redux", "Node.js", "Express.js", "MongoDB", "Gemini API", "Vercel", "Render"],
-    // TODO: Replace with exact GitHub repository URL for Resume Builder
-    link: "https://github.com/",
+    // TODO: Optionally replace with the specific GitHub repository URL for Resume Builder
+    link: "https://github.com/arunima2007",
   },
   moodshift: {
     kicker: "03 · COMPUTER VISION · RECOMMENDER SYSTEMS",
@@ -47,8 +47,8 @@ const PROJECT_DETAILS = {
     ],
     arch: "Webcam / Image  →  MTCNN + FER (OpenCV / TensorFlow)  →  FastAPI Filtering (114K+ Spotify Tracks)  →  React Dashboard",
     stack: ["React.js", "FastAPI", "TensorFlow / Keras", "OpenCV", "FER", "MTCNN"],
-    // TODO: Replace with exact GitHub repository URL for MoodShift
-    link: "https://github.com/",
+    // TODO: Optionally replace with the specific GitHub repository URL for MoodShift
+    link: "https://github.com/arunima2007",
   },
 };
 
